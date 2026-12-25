@@ -1,0 +1,13 @@
+{
+  "name": "arunika-construction",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./dist/output.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./dist/output.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "latest",
+    "tailwindcss": "latest"
+  }
+}
